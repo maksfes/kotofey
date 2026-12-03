@@ -146,6 +146,11 @@ html, body, #root {
 
 .overlay-transparent {
   background: rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}
+
+.overlay-transparent .level-complete-card {
+  pointer-events: auto;
 }
 
 @keyframes fadeIn {
